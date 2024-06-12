@@ -9,8 +9,9 @@ If you're already using Terraform, AWS, and GitHub then this project will slide 
 ## How it Works
 Dorkly primarily consists of a dockerized server process that you host somewhere your app can reach. Once you've added the LaunchDarkly SDK to your app's code, your app will connect to your Dorkly server at runtime to request flag data and listen for updates.
 
-Flag rules are managed in GitHub using a simple yaml format. Example flags repo: [dorkly-flags-example](https://github.com/dorklyorg/dorkly-flags-example)
-See [Architecture](https://github.com/dorklyorg/dorkly/wiki/5.-Architecture) for more details
+Flag rules are managed in GitHub using a simple yaml format. [Example flags repo](https://github.com/dorklyorg/dorkly-flags-example)
+
+For more info check out [Architecture](https://github.com/dorklyorg/dorkly/wiki/5.-Architecture).
 
 ## Key Concepts
 - [Project](https://docs.launchdarkly.com/home/getting-started/vocabulary#project)
