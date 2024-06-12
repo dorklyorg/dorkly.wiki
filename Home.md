@@ -13,10 +13,10 @@ Flag rules are managed in GitHub using a simple yaml format. Example flags repo:
 See [Architecture](https://github.com/dorklyorg/dorkly/wiki/5.-Architecture) for more details
 
 ## Key Concepts
-1. [Project](https://docs.launchdarkly.com/home/getting-started/vocabulary#project)
-1. [Environment](https://docs.launchdarkly.com/home/getting-started/vocabulary#environment)
-1. [Flag](https://docs.launchdarkly.com/home/getting-started/vocabulary#flag)
-1. [SDK](https://docs.launchdarkly.com/home/getting-started/vocabulary#sdk)
+- [Project](https://docs.launchdarkly.com/home/getting-started/vocabulary#project)
+- [Environment](https://docs.launchdarkly.com/home/getting-started/vocabulary#environment)
+- [Flag](https://docs.launchdarkly.com/home/getting-started/vocabulary#flag)
+- [SDK](https://docs.launchdarkly.com/home/getting-started/vocabulary#sdk)
 
 
 ## Status
