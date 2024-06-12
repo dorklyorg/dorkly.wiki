@@ -5,7 +5,14 @@ Dorkly is a git-based open source feature flag backend for [LaunchDarkly](https:
 Dorkly strives to be a simple feature flagging system without the cognitive load of yet another tool. If you're feeling fatigue from too many SaaS products then this might be if interest to you.
 If you're already using Terraform, AWS, and GitHub then this project will slide right into your existing workflow.
 
-Example flags repo: [dorkly-flags-example](https://github.com/dorklyorg/dorkly-flags-example)
+
+## How it Works
+Dorkly primarily consists of a dockerized server process that you host somewhere your app can reach. Once you've added the LaunchDarkly SDK to your app's code, your app will connect to your Dorkly server at runtime to request flag data and listen for updates.
+
+Flag rules are managed in GitHub using a simple yaml format. Example flags repo: [dorkly-flags-example](https://github.com/dorklyorg/dorkly-flags-example)
+See [Architecture]() for more details
+
+
 
 ## Status
 This project is in the early stages of development. Feedback is appreciated. Early adopters, tire-kickers, and contributors are welcome. It's not to late to make major changes!
