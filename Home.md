@@ -1,6 +1,6 @@
 # Dorkly Feature Flags
 Free Open Source [Feature Flag](https://martinfowler.com/articles/feature-toggles.html) system.
-Dorkly is a git-based open source feature flag backend for [LaunchDarkly](https://launchdarkly.com/features/feature-flags/)'s open source [SDKs](https://docs.launchdarkly.com/sdk). It allows you to implement powerful consistent feature flagging in dozens of languages using LaunchDarkly's battle-tested SDKs.
+Dorkly is a git-based open source feature flag backend for [LaunchDarkly](https://launchdarkly.com/features/feature-flags/)'s open source [SDKs](https://docs.launchdarkly.com/sdk). It allows you to implement feature flagging consistently across dozens of languages using LaunchDarkly's battle-tested SDKs.
 
 Dorkly strives to be a simple feature flagging system without the cognitive load of yet another tool. If you're feeling fatigue from too many SaaS products then this might be if interest to you.
 If you're already using Terraform, AWS, and GitHub then this project will slide right into your existing workflow.
