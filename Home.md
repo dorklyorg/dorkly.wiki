@@ -21,7 +21,7 @@ For more info check out [Architecture](https://github.com/dorklyorg/dorkly/wiki/
 
 
 ## Status
-This project is in the early stages of development. It can be used in production if you're ok with the Dorkly server topology not yet being HA. Feedback is appreciated. Early adopters, tire-kickers, and contributors are welcome. It's not to late to make major changes! [Pending tasks](https://github.com/dorklyorg/dorkly/blob/main/tasks.md).
+This project is in the early stages of development. It can be used in production if you're ok with the Dorkly server topology not yet being HA (Highly Available). Feedback is appreciated. Early adopters, tire-kickers, and contributors are welcome. It's not to late to make major changes! [Pending tasks](https://github.com/dorklyorg/dorkly/blob/main/tasks.md).
 
 ## Supported Features
 LaunchDarkly is a powerful system with a lot of features. Dorkly is a subset of that functionality. Here's what is supported so far:
