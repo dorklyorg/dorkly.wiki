@@ -29,3 +29,4 @@ LaunchDarkly is a powerful system with a lot of features. Dorkly is a subset of 
 2. Boolean flags: either on or off, or a percent rollout based on user id
 3. [Server-side flags and client-side](https://docs.launchdarkly.com/sdk/concepts/client-side-server-side) flags (can exclude client-side on a per-flag basis)
 4. Secrets management: SDK keys are stored in AWS Secrets Manager and exported as Terraform outputs. They are also displayed in the generated environment READMEs. [Example](https://github.com/dorklyorg/dorkly-flags-example/tree/main/project/environments/dev)
+5. Fast Updates: Once your Feature Flag Changes are merged expect the changes to be reflected in your application in under a minute.
